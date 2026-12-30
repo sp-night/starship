@@ -1,0 +1,49 @@
+# SP Night — Garoa
+# A mesma janela, vista através do chuvisco. Cinza chapado — a garoa não esfria a cidade, ela desbota.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/starship
+#
+# install: ~/.config/starship.toml
+# enable:  palette = "sp_night_garoa"   (before the first [section])
+
+[palettes.sp_night_garoa]
+# Roles. Use these names in a `style`.
+accent = "#f3a562"
+accent_alt = "#829fdf"
+fg_bright = "#e4eaf3"
+fg = "#d0d6df"
+fg_dim = "#9ca4af"
+fg_muted = "#838a95"
+panel = "#1f2123"
+selection = "#2d2f31"
+on_accent = "#0d0f10"
+
+error = "#ea7f7f"
+warn = "#ebce8a"
+info = "#829fdf"
+ok = "#98d4a3"
+
+added = "#98d4a3"
+modified = "#ebce8a"
+removed = "#ea7f7f"
+conflict = "#ea7f7f"
+
+# The names Starship's defaults are written with, so an untouched prompt follows
+# too. `purple` is what Starship calls magenta.
+black = "#0d0f10"
+red = "#ea7f7f"
+green = "#98d4a3"
+yellow = "#ebce8a"
+blue = "#829fdf"
+purple = "#bca1e5"
+cyan = "#73c2c8"
+white = "#9ca4af"
+bright-black = "#838a95"
+bright-red = "#ff9291"
+bright-green = "#abe8b6"
+bright-yellow = "#ffe29d"
+bright-blue = "#94b2f3"
+bright-purple = "#cfb4f9"
+bright-cyan = "#86d5db"
+bright-white = "#e4eaf3"

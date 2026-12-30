@@ -1,0 +1,55 @@
+---
+spn:
+  version: "1.5.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.toml"
+---
+# SP Night — {{ .FlavorLabel }}
+# {{ .FlavorDesc }}
+#
+# Generated from the SP Night palette — do not edit by hand.
+# {{ .Repo }}
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}   (before the first [section])
+
+[palettes.sp_night_{{ .Flavor }}]
+# Roles. Use these names in a `style`.
+accent = "{{ .R.ui.accent }}"
+accent_alt = "{{ .R.ui.accent_alt }}"
+fg_bright = "{{ .R.ui.fg_bright }}"
+fg = "{{ .R.ui.fg }}"
+fg_dim = "{{ .R.ui.fg_dim }}"
+fg_muted = "{{ .R.ui.fg_muted }}"
+panel = "{{ .R.ui.panel }}"
+selection = "{{ .R.ui.selection }}"
+on_accent = "{{ .R.ui.on_accent }}"
+
+error = "{{ .R.diagnostic.error }}"
+warn = "{{ .R.diagnostic.warn }}"
+info = "{{ .R.diagnostic.info }}"
+ok = "{{ .R.diagnostic.ok }}"
+
+added = "{{ .R.git.added }}"
+modified = "{{ .R.git.modified }}"
+removed = "{{ .R.git.removed }}"
+conflict = "{{ .R.git.conflict }}"
+
+# The names Starship's defaults are written with, so an untouched prompt follows
+# too. `purple` is what Starship calls magenta.
+black = "{{ .R.ansi.black }}"
+red = "{{ .R.ansi.red }}"
+green = "{{ .R.ansi.green }}"
+yellow = "{{ .R.ansi.yellow }}"
+blue = "{{ .R.ansi.blue }}"
+purple = "{{ .R.ansi.magenta }}"
+cyan = "{{ .R.ansi.cyan }}"
+white = "{{ .R.ansi.white }}"
+bright-black = "{{ .R.ansi.bright_black }}"
+bright-red = "{{ .R.ansi.bright_red }}"
+bright-green = "{{ .R.ansi.bright_green }}"
+bright-yellow = "{{ .R.ansi.bright_yellow }}"
+bright-blue = "{{ .R.ansi.bright_blue }}"
+bright-purple = "{{ .R.ansi.bright_magenta }}"
+bright-cyan = "{{ .R.ansi.bright_cyan }}"
+bright-white = "{{ .R.ansi.bright_white }}"
