@@ -1,0 +1,49 @@
+# SP Night — Noite Paulista
+# A cidade às 3h. O escuro azul-violeta do tokyodark, e o poste de sódio queimando quente por cima.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/starship
+#
+# install: ~/.config/starship.toml
+# enable:  palette = "sp_night_noite"   (before the first [section])
+
+[palettes.sp_night_noite]
+# Roles. Use these names in a `style`.
+accent = "#f2984a"
+accent_alt = "#6e92de"
+fg_bright = "#e7ebff"
+fg = "#d3d7eb"
+fg_dim = "#868999"
+fg_muted = "#707380"
+panel = "#1d1f2d"
+selection = "#272937"
+on_accent = "#0f101a"
+
+error = "#ea5d5d"
+warn = "#f5c66b"
+info = "#6e92de"
+ok = "#89d093"
+
+added = "#89d093"
+modified = "#f5c66b"
+removed = "#ea5d5d"
+conflict = "#ea5d5d"
+
+# The names Starship's defaults are written with, so an untouched prompt follows
+# too. `purple` is what Starship calls magenta.
+black = "#0f101a"
+red = "#ea5d5d"
+green = "#89d093"
+yellow = "#f5c66b"
+blue = "#6e92de"
+purple = "#b094e2"
+cyan = "#5dbec4"
+white = "#868999"
+bright-black = "#707380"
+bright-red = "#ff716f"
+bright-green = "#9ce4a6"
+bright-yellow = "#ffdc9c"
+bright-blue = "#80a5f2"
+bright-purple = "#c3a7f6"
+bright-cyan = "#71d1d7"
+bright-white = "#e7ebff"
